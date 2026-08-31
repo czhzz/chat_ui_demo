@@ -1,0 +1,29 @@
+name: chat_ui_demo
+description: "Flutter 聊天界面开发实战示例：从气泡到流式消息（掘金文章配套 demo）"
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # 状态管理
+  provider: ^6.1.1
+  # 时间格式化
+  intl: ^0.19.0
+  # WebSocket 客户端
+  web_socket_channel: ^3.0.0
+  # 缓存图片
+  cached_network_image: ^3.3.1
+  # 加载更多（下拉加载历史）
+  pull_to_refresh: ^2.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
